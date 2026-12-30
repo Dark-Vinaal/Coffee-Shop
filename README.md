@@ -61,7 +61,13 @@ Coffee-Shop/
 
 ---
 
-### 📸 Screenshots
+### 🔗 Live Demo
+
+> Click here to view the site [coffee-shop](https://brew-coffee-house.vercel.app/)
+
+---
+
+### 📸 Preview
 
 ![CoffeeShop1](https://github.com/Dark-Vinaal/Coffee-Shop/blob/main/assets/coffeeshop1.png)
 ![CoffeeShop2](https://github.com/Dark-Vinaal/Coffee-Shop/blob/main/assets/coffeeshop2.png)
@@ -69,28 +75,38 @@ Coffee-Shop/
 
 ---
 
-### 🔗 Live Demo
+## 📄 License
 
-> [Click here to view the site](https://brew-coffee-house.vercel.app/)
+This project is released under the **MIT License**,
+
+- ✔ You can use it
+- ✔ You can modify it
+- ✔ You can share it
+- ✔ You can contribute
 
 ---
 
 ## 👨‍💻 Author
 
-### Vinaal R
+**Vinaal R**
 
-Passionate Learner | Aspiring Developer | Python Enthusiast
-
-### Contact me through 
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinaal/) [![GitHub](https://img.shields.io/badge/GitHub-%23181717.svg?logo=github&logoColor=white)](https://github.com/Dark-Vinaal) 
-
-<a href="https://vinaalr.netlify.app/">
-  <img src="https://img.shields.io/badge/VR%20-%20Portfolio-d5d5d5?style=for-the-badge&labelColor=0A0209&color=d5d5d5&logoColor=0A0209" />
-</a>
+<p align="left">
+  <a href="https://vinaalr.netlify.app/">
+    <img src="https://img.shields.io/badge/View_Portfolio-111827?style=for-the-badge&logo=netlify&logoColor=00C7B7" alt="View Portfolio"/>
+  </a>
+  <a href="https://darkxzz.netlify.app/">
+    <img src="https://img.shields.io/badge/Explore_Linktree-111827?style=for-the-badge&logo=linktree&logoColor=43E55E" alt="Explore Linktree"/>
+  </a>
+  <a href="https://www.linkedin.com/in/vinaal/">
+    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="Connect on LinkedIn"/>
+  </a>
+  <a href="https://github.com/Dark-Vinaal">
+    <img src="https://img.shields.io/badge/Open_GitHub_Profile-111827?style=for-the-badge&logo=github&logoColor=A855F7" alt="Follow Me On GitHub Profile"/>
+  </a>
+</p>
 
 ---
 
-> If you like this project, please consider giving it a ⭐! Your support helps keep the development going.
+> ⭐ *If you found this project useful, consider giving it a star and sharing it with fellow developers!*
 
---- 
+---
